@@ -1,1 +1,6 @@
-extends: xcfg8049
+queue_rules:
+  - name: default
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @relmgr8049
