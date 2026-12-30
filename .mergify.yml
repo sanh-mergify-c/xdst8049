@@ -1,11 +1,10 @@
 merge_protections_settings:
   auto_merge_conditions:
-    - author = @ctlteam9020
+    - author = @hush-team
 merge_protections:
-  - name: core team only
+  - name: r
     if:
       - base = main
     success_conditions:
-      - author = @ctlteam9020
-queue_rules:
-  - name: default
+      - author = @hush-team
+      - approved-reviews-by = @hush-team
