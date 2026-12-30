@@ -1,11 +1,11 @@
 merge_protections_settings:
   auto_merge_conditions:
-    - author = @coreteam8049
+    - author = @ctlteam9020
 merge_protections:
   - name: core team only
     if:
       - base = main
     success_conditions:
-      - author = @coreteam8049
+      - author = @ctlteam9020
 queue_rules:
   - name: default
